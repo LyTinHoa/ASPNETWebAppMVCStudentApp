@@ -1,28 +1,7 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|d:\\college\\coding homework\\application technology - c#\\lab6\\524h0015_lytinhoa\\aspnetwebappmvcstudentapp\\aspnetwebappmvcstudentapp\\aspnetwebappmvcstudentapp\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|solutionrelative:aspnetwebappmvcstudentapp\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|d:\\college\\coding homework\\application technology - c#\\lab6\\524h0015_lytinhoa\\aspnetwebappmvcstudentapp\\aspnetwebappmvcstudentapp\\aspnetwebappmvcstudentapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|solutionrelative:aspnetwebappmvcstudentapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|d:\\college\\coding homework\\application technology - c#\\lab6\\524h0015_lytinhoa\\aspnetwebappmvcstudentapp\\aspnetwebappmvcstudentapp\\aspnetwebappmvcstudentapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|solutionrelative:aspnetwebappmvcstudentapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\aspnetwebappmvcstudentapp\\schoolmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
-      "RelativeMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|solutionrelative:aspnetwebappmvcstudentapp\\schoolmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\aspnetwebappmvcstudentapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5FA540FC-AF91-4607-87F5-9395DFA98412}|ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp.csproj|solutionrelative:aspnetwebappmvcstudentapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    }
-  ],
+  "WorkspaceRootPath": "D:\\College\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\",
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -30,70 +9,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": -1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "RouteConfig.cs",
-              "DocumentMoniker": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\App_Start\\RouteConfig.cs",
-              "RelativeDocumentMoniker": "ASPNETWebAppMVCStudentApp\\App_Start\\RouteConfig.cs",
-              "ToolTip": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\App_Start\\RouteConfig.cs",
-              "RelativeToolTip": "ASPNETWebAppMVCStudentApp\\App_Start\\RouteConfig.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T11:32:37.695Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\Views\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "ASPNETWebAppMVCStudentApp\\Views\\Account\\Login.cshtml",
-              "ToolTip": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\Views\\Account\\Login.cshtml",
-              "RelativeToolTip": "ASPNETWebAppMVCStudentApp\\Views\\Account\\Login.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-18T11:32:01.012Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "ASPNETWebAppMVCStudentApp\\Controllers\\AccountController.cs",
-              "ToolTip": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "ASPNETWebAppMVCStudentApp\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T11:26:29.821Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "SchoolModel.edmx [Diagram1]",
-              "DocumentMoniker": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\SchoolModel.edmx",
-              "RelativeDocumentMoniker": "ASPNETWebAppMVCStudentApp\\SchoolModel.edmx",
-              "ToolTip": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\SchoolModel.edmx [Diagram1]",
-              "RelativeToolTip": "ASPNETWebAppMVCStudentApp\\SchoolModel.edmx [Diagram1]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
-              "WhenOpened": "2026-03-18T11:02:11.105Z",
-              "EditorCaption": " [Diagram1]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "ASPNETWebAppMVCStudentApp\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\College\\Coding Homework\\Application Technology - C#\\Lab6\\524H0015_LyTinHoa\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\ASPNETWebAppMVCStudentApp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "ASPNETWebAppMVCStudentApp\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBwAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-18T09:52:21.189Z"
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
             }
           ]
         }

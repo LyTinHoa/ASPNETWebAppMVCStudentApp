@@ -1,0 +1,20 @@
+﻿@{ ViewBag.Title = "Student Reports"; }
+
+<div class="container mt-4">
+    <h2>Grade Report Generator</h2>
+    <p>Select a course below to download the student grade report as a PDF.</p>
+    <hr />
+
+    @using (Html.BeginForm("GenerateReport", "Report", FormMethod.Post))
+    {
+        <div class="row">
+            <div class="col-md-4">
+                <label class="form-label">Select Course:</label>
+                @Html.DropDownList("CourseID", null, "-- Choose a Course --", new { @class = "form-control" })
+            </div>
+            <div class="col-md-2" style="margin-top: 32px;">
+                <button type="submit" class="btn btn-success">Download PDF</button>
+            </div>
+        </div>
+    }
+</div>
