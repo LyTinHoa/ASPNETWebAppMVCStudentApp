@@ -13,6 +13,7 @@
         <AssociationConnector Association="SchoolDBModel.FK__Courses__Departm__4D94879B" ManuallyRouted="false" />
         <AssociationConnector Association="SchoolDBModel.FK__Enrollmen__Cours__52593CB8" ManuallyRouted="false" />
         <AssociationConnector Association="SchoolDBModel.FK__Enrollmen__Stude__534D60F1" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="SchoolDBModel.tblUser" Width="1.5" PointX="7.375" PointY="0.75" />
       </Diagram>
     </edmx:Diagrams>
   </edmx:Designer>
